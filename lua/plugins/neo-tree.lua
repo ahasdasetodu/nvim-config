@@ -17,6 +17,10 @@ require('neo-tree').setup {
     window = {
       mappings = {
         ['<leader>e'] = 'close_window',
+        ['<leader>o'] = {
+          function(state) require('config.open').open(state.tree:get_node().path) end,
+          desc = 'open externally',
+        },
       },
     },
   },

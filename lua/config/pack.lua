@@ -31,6 +31,15 @@ vim.api.nvim_create_autocmd('PackChanged', {
       return
     end
 
+    if name == 'markdown-preview.nvim' then
+      if vim.fn.executable 'npx' == 1 then
+        run_build(name, { 'npx', '--yes', 'yarn', 'install', '--frozen-lockfile' }, vim.fs.joinpath(ev.data.path, 'app'))
+      else
+        vim.notify('markdown-preview.nvim needs node and npx', vim.log.levels.WARN)
+      end
+      return
+    end
+
     if name == 'nvim-treesitter' then
       if not ev.data.active then vim.cmd.packadd 'nvim-treesitter' end
       vim.cmd 'TSUpdate'

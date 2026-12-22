@@ -1,6 +1,7 @@
 require 'config.options'
 require 'config.keymaps'
 require 'config.autocmds'
+require 'config.open'
 require 'config.pack'
 
 -- editor and git load before ui so gitsigns is configured before the colorscheme.
@@ -15,7 +16,7 @@ require 'plugins.cmp'
 require 'plugins.treesitter'
 require 'plugins.neo-tree'
 require 'plugins.toggleterm'
-require 'plugins.render-markdown'
+require 'plugins.markdown-preview'
 require 'plugins.claude'
 
 -- Available but disabled. Uncomment to enable.

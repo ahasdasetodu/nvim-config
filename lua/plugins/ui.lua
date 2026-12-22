@@ -11,6 +11,7 @@ require('which-key').setup {
     { '<leader>g', group = 'Git' },
     { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } },
     { '<leader>p', group = 'Python' },
+    { '<leader>m', group = '[M]arkdown' },
     { 'gr', group = 'LSP Actions', mode = { 'n' } },
   },
 }
